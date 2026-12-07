@@ -1,0 +1,6 @@
+{
+  "name": "LifeLine Bangladesh (LifeLine BD)",
+  "description": "Connecting People, Saving Lives. Modular healthcare and emergency management platform with 12-role RBAC, live SOS dispatch, and bilingual support.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
